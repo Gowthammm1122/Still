@@ -19,7 +19,7 @@ export default function Navbar() {
         <header className="sticky top-0 z-50 w-full bg-[#F5F2EA] border-b border-[#39412F]/10">
             <div className="mx-auto flex h-24 md:h-28 max-w-[1440px] items-center justify-between px-6 md:px-16">
                 {/* Brand Logo (Replace /logo.svg if your filename is .png or inside a subfolder) */}
-                <Link href="" className="relative flex items-center shrink-0">
+                <Link href="/" className="relative flex items-center shrink-0">
                     <Image
                         src="/logo/logo.svg"
                         alt="Still at Wellington"
